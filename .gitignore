@@ -1,0 +1,5 @@
+.venv/
+contact.json
+contact_qr.png
+__pycache__/
+.DS_Store
