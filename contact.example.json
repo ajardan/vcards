@@ -7,5 +7,6 @@
   "email": "",
   "url": "",
   "address": "",
-  "photo_url": ""
+  "photo_path": "",
+  "card_url": ""
 }
